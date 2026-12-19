@@ -210,7 +210,9 @@
       "climb",
       "ride_moto",
       "ride_bike",
-      "pistol_shoot"
+      "pistol_shoot",
+      "diag_se_walk",
+      "diag_ne_walk"
     ],
     "actions": {
       "guard": {
@@ -592,6 +594,22 @@
         "fps": 12,
         "strip": "attack/pistol_shoot-90.png",
         "custom": true
+      },
+      "diag_se_walk": {
+        "label": "步行·斜右下",
+        "frame_count": 8,
+        "fps": 8,
+        "strip": "walk/diag_se_walk-45.png",
+        "custom": true,
+        "loop": true
+      },
+      "diag_ne_walk": {
+        "label": "步行·斜右上(背面)",
+        "frame_count": 8,
+        "fps": 8,
+        "strip": "walk/diag_ne_walk-135.png",
+        "custom": true,
+        "back": true
       }
     },
     "aliases": {
@@ -687,16 +705,6 @@
         "ride_moto",
         "ride_bike"
       ],
-      "diagonal": [
-        "diag_se_idle",
-        "diag_se_run",
-        "diag_se_hurt",
-        "diag_se_downed",
-        "diag_ne_idle",
-        "diag_ne_run",
-        "diag_ne_hurt",
-        "diag_ne_downed"
-      ],
       "combat": [
         "idle_breath",
         "attack_left",
@@ -740,6 +748,16 @@
         "run_left",
         "run_up"
       ],
+      "diagonal": [
+        "diag_se_idle",
+        "diag_se_run",
+        "diag_se_hurt",
+        "diag_se_downed",
+        "diag_ne_idle",
+        "diag_ne_run",
+        "diag_ne_hurt",
+        "diag_ne_downed"
+      ],
       "weapon_attacks": [
         "sword_slash",
         "greatsword_cleave",
@@ -767,7 +785,13 @@
       "attack_left",
       "hurt",
       "downed",
-      "gun_sweep"
+      "gun_sweep",
+      "diag_se_walk",
+      "diag_ne_walk",
+      "run_down",
+      "run_up",
+      "diag_se_run",
+      "diag_ne_run"
     ],
     "actions": {
       "gun_sweep": {
@@ -775,6 +799,55 @@
         "frame_count": 8,
         "fps": 8,
         "strip": "attack/gun_sweep-0.png"
+      },
+      "diag_se_walk": {
+        "label": "步行·斜右下",
+        "frame_count": 5,
+        "fps": 8,
+        "strip": "walk/diag_se_walk-45.png",
+        "custom": true,
+        "loop": true
+      },
+      "diag_ne_walk": {
+        "label": "步行·斜右上(背面)",
+        "frame_count": 6,
+        "fps": 8,
+        "strip": "walk/diag_ne_walk-135.png",
+        "custom": true,
+        "back": true
+      },
+      "run_down": {
+        "label": "奔跑·正面",
+        "frame_count": 6,
+        "fps": 10,
+        "strip": "run/run_down-0.png",
+        "custom": true
+      },
+      "run_up": {
+        "label": "奔跑·背面",
+        "frame_count": 5,
+        "fps": 10,
+        "strip": "run/run_up-180.png",
+        "custom": true,
+        "back": true,
+        "loop": true
+      },
+      "diag_se_run": {
+        "label": "奔跑·斜右下",
+        "frame_count": 5,
+        "fps": 10,
+        "strip": "run/diag_se_run-45.png",
+        "custom": true,
+        "loop": true
+      },
+      "diag_ne_run": {
+        "label": "奔跑·斜右上(背面)",
+        "frame_count": 5,
+        "fps": 10,
+        "strip": "run/diag_ne_run-135.png",
+        "custom": true,
+        "back": true,
+        "loop": true
       }
     },
     "aliases": {
@@ -803,5 +876,373 @@
         "gun_sweep"
       ]
     }
+  },
+  "64px_6h_f": {
+    "order": [
+      "stand_front",
+      "idle_left",
+      "stand_back",
+      "walk_down",
+      "walk_left",
+      "walk_up",
+      "run_left",
+      "attack_left",
+      "hurt",
+      "downed",
+      "diag_se_walk",
+      "diag_ne_walk",
+      "run_down",
+      "run_up",
+      "diag_se_run",
+      "diag_ne_run"
+    ],
+    "actions": {
+      "diag_se_walk": {
+        "label": "步行·斜右下",
+        "frame_count": 5,
+        "fps": 8,
+        "strip": "walk/diag_se_walk-45.png",
+        "custom": true,
+        "loop": true
+      },
+      "diag_ne_walk": {
+        "label": "步行·斜右上(背面)",
+        "frame_count": 5,
+        "fps": 8,
+        "strip": "walk/diag_ne_walk-135.png",
+        "custom": true,
+        "back": true,
+        "loop": true
+      },
+      "run_down": {
+        "label": "奔跑·正面",
+        "frame_count": 6,
+        "fps": 10,
+        "strip": "run/run_down-0.png",
+        "custom": true
+      },
+      "run_up": {
+        "label": "奔跑·背面",
+        "frame_count": 5,
+        "fps": 10,
+        "strip": "run/run_up-180.png",
+        "custom": true,
+        "back": true,
+        "loop": true
+      },
+      "diag_se_run": {
+        "label": "奔跑·斜右下",
+        "frame_count": 5,
+        "fps": 10,
+        "strip": "run/diag_se_run-45.png",
+        "custom": true,
+        "loop": true
+      },
+      "diag_ne_run": {
+        "label": "奔跑·斜右上(背面)",
+        "frame_count": 5,
+        "fps": 10,
+        "strip": "run/diag_ne_run-135.png",
+        "custom": true,
+        "back": true,
+        "loop": true
+      }
+    },
+    "aliases": {},
+    "alias_labels": {},
+    "groups": {}
+  },
+  "64px_chibi_f": {
+    "order": [
+      "stand_front",
+      "idle_left",
+      "stand_back",
+      "walk_down",
+      "walk_left",
+      "walk_up",
+      "run_left",
+      "attack_left",
+      "hurt",
+      "downed",
+      "diag_se_walk",
+      "diag_ne_walk",
+      "run_down",
+      "run_up",
+      "diag_se_run",
+      "diag_ne_run"
+    ],
+    "actions": {
+      "diag_se_walk": {
+        "label": "步行·斜右下",
+        "frame_count": 5,
+        "fps": 8,
+        "strip": "walk/diag_se_walk-45.png",
+        "custom": true,
+        "loop": true
+      },
+      "diag_ne_walk": {
+        "label": "步行·斜右上(背面)",
+        "frame_count": 5,
+        "fps": 8,
+        "strip": "walk/diag_ne_walk-135.png",
+        "custom": true,
+        "back": true,
+        "loop": true
+      },
+      "run_down": {
+        "label": "奔跑·正面",
+        "frame_count": 6,
+        "fps": 10,
+        "strip": "run/run_down-0.png",
+        "custom": true
+      },
+      "run_up": {
+        "label": "奔跑·背面",
+        "frame_count": 6,
+        "fps": 10,
+        "strip": "run/run_up-180.png",
+        "custom": true,
+        "back": true
+      },
+      "diag_se_run": {
+        "label": "奔跑·斜右下",
+        "frame_count": 5,
+        "fps": 10,
+        "strip": "run/diag_se_run-45.png",
+        "custom": true,
+        "loop": true
+      },
+      "diag_ne_run": {
+        "label": "奔跑·斜右上(背面)",
+        "frame_count": 5,
+        "fps": 10,
+        "strip": "run/diag_ne_run-135.png",
+        "custom": true,
+        "back": true,
+        "loop": true
+      }
+    },
+    "aliases": {},
+    "alias_labels": {},
+    "groups": {}
+  },
+  "64px_chibi_mini": {
+    "order": [
+      "stand_front",
+      "idle_left",
+      "stand_back",
+      "walk_down",
+      "walk_left",
+      "walk_up",
+      "run_left",
+      "attack_left",
+      "hurt",
+      "downed",
+      "diag_se_walk",
+      "diag_ne_walk",
+      "run_down",
+      "run_up",
+      "diag_se_run",
+      "diag_ne_run"
+    ],
+    "actions": {
+      "diag_se_walk": {
+        "label": "步行·斜右下",
+        "frame_count": 5,
+        "fps": 8,
+        "strip": "walk/diag_se_walk-45.png",
+        "custom": true,
+        "loop": true
+      },
+      "diag_ne_walk": {
+        "label": "步行·斜右上(背面)",
+        "frame_count": 5,
+        "fps": 8,
+        "strip": "walk/diag_ne_walk-135.png",
+        "custom": true,
+        "back": true,
+        "loop": true
+      },
+      "run_down": {
+        "label": "奔跑·正面",
+        "frame_count": 6,
+        "fps": 10,
+        "strip": "run/run_down-0.png",
+        "custom": true
+      },
+      "run_up": {
+        "label": "奔跑·背面",
+        "frame_count": 5,
+        "fps": 10,
+        "strip": "run/run_up-180.png",
+        "custom": true,
+        "back": true,
+        "loop": true
+      },
+      "diag_se_run": {
+        "label": "奔跑·斜右下",
+        "frame_count": 5,
+        "fps": 10,
+        "strip": "run/diag_se_run-45.png",
+        "custom": true,
+        "loop": true
+      },
+      "diag_ne_run": {
+        "label": "奔跑·斜右上(背面)",
+        "frame_count": 5,
+        "fps": 10,
+        "strip": "run/diag_ne_run-135.png",
+        "custom": true,
+        "back": true,
+        "loop": true
+      }
+    },
+    "aliases": {},
+    "alias_labels": {},
+    "groups": {}
+  },
+  "256px_hd_chibi_f": {
+    "order": [
+      "stand_front",
+      "idle_left",
+      "stand_back",
+      "walk_down",
+      "walk_left",
+      "walk_up",
+      "run_left",
+      "attack_left",
+      "hurt",
+      "downed",
+      "diag_se_walk",
+      "diag_ne_walk",
+      "run_down",
+      "run_up",
+      "diag_se_run",
+      "diag_ne_run"
+    ],
+    "actions": {
+      "diag_se_walk": {
+        "label": "步行·斜右下",
+        "frame_count": 6,
+        "fps": 8,
+        "strip": "walk/diag_se_walk-45.png",
+        "custom": true
+      },
+      "diag_ne_walk": {
+        "label": "步行·斜右上(背面)",
+        "frame_count": 6,
+        "fps": 8,
+        "strip": "walk/diag_ne_walk-135.png",
+        "custom": true,
+        "back": true
+      },
+      "run_down": {
+        "label": "奔跑·正面",
+        "frame_count": 6,
+        "fps": 10,
+        "strip": "run/run_down-0.png",
+        "custom": true
+      },
+      "run_up": {
+        "label": "奔跑·背面",
+        "frame_count": 6,
+        "fps": 10,
+        "strip": "run/run_up-180.png",
+        "custom": true,
+        "back": true
+      },
+      "diag_se_run": {
+        "label": "奔跑·斜右下",
+        "frame_count": 6,
+        "fps": 10,
+        "strip": "run/diag_se_run-45.png",
+        "custom": true
+      },
+      "diag_ne_run": {
+        "label": "奔跑·斜右上(背面)",
+        "frame_count": 6,
+        "fps": 10,
+        "strip": "run/diag_ne_run-135.png",
+        "custom": true,
+        "back": true
+      }
+    },
+    "aliases": {},
+    "alias_labels": {},
+    "groups": {}
+  },
+  "256px_hd_7h_f": {
+    "order": [
+      "stand_front",
+      "idle_left",
+      "stand_back",
+      "walk_down",
+      "walk_left",
+      "walk_up",
+      "run_left",
+      "attack_left",
+      "hurt",
+      "downed",
+      "diag_se_walk",
+      "diag_ne_walk",
+      "run_down",
+      "run_up",
+      "diag_se_run",
+      "diag_ne_run"
+    ],
+    "actions": {
+      "diag_se_walk": {
+        "label": "步行·斜右下",
+        "frame_count": 5,
+        "fps": 8,
+        "strip": "walk/diag_se_walk-45.png",
+        "custom": true,
+        "loop": true
+      },
+      "diag_ne_walk": {
+        "label": "步行·斜右上(背面)",
+        "frame_count": 5,
+        "fps": 8,
+        "strip": "walk/diag_ne_walk-135.png",
+        "custom": true,
+        "back": true,
+        "loop": true
+      },
+      "run_down": {
+        "label": "奔跑·正面",
+        "frame_count": 6,
+        "fps": 10,
+        "strip": "run/run_down-0.png",
+        "custom": true,
+        "loop": true
+      },
+      "run_up": {
+        "label": "奔跑·背面",
+        "frame_count": 6,
+        "fps": 10,
+        "strip": "run/run_up-180.png",
+        "custom": true,
+        "back": true
+      },
+      "diag_se_run": {
+        "label": "奔跑·斜右下",
+        "frame_count": 6,
+        "fps": 10,
+        "strip": "run/diag_se_run-45.png",
+        "custom": true
+      },
+      "diag_ne_run": {
+        "label": "奔跑·斜右上(背面)",
+        "frame_count": 5,
+        "fps": 10,
+        "strip": "run/diag_ne_run-135.png",
+        "custom": true,
+        "back": true,
+        "loop": true
+      }
+    },
+    "aliases": {},
+    "alias_labels": {},
+    "groups": {}
   }
 }
