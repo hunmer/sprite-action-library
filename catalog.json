@@ -192,12 +192,13 @@
       "diag_ne_hurt",
       "diag_ne_downed",
       "cheer_jump",
+      "blow_kiss",
+      "head_shake",
       "stretch",
       "sword_slash",
       "greatsword_cleave",
       "lance_thrust",
       "axe_sweep",
-      "dagger_stab",
       "bow_shoot",
       "staff_cast",
       "hammer_slam",
@@ -208,11 +209,17 @@
       "dodge_back",
       "use_item",
       "climb",
+      "prone_crawl",
       "ride_moto",
       "ride_bike",
       "pistol_shoot",
       "diag_se_walk",
-      "diag_ne_walk"
+      "diag_ne_walk",
+      "jump",
+      "diag_se_jump",
+      "jump_left",
+      "diag_ne_jump",
+      "jump_up"
     ],
     "actions": {
       "guard": {
@@ -496,13 +503,6 @@
         "custom": true,
         "strip": "attack/axe_sweep-45.png"
       },
-      "dagger_stab": {
-        "label": "匕首快速连刺",
-        "frame_count": 16,
-        "fps": 10,
-        "custom": true,
-        "strip": "attack/dagger_stab-45.png"
-      },
       "bow_shoot": {
         "label": "弓箭拉弦射击",
         "frame_count": 16,
@@ -610,6 +610,68 @@
         "strip": "walk/diag_ne_walk-135.png",
         "custom": true,
         "back": true
+      },
+      "blow_kiss": {
+        "label": "抛飞吻",
+        "frame_count": 8,
+        "fps": 8,
+        "custom": true,
+        "strip": "emote/blow_kiss-0.png"
+      },
+      "prone_crawl": {
+        "label": "匍匐前进",
+        "frame_count": 8,
+        "fps": 7,
+        "custom": true,
+        "strip": "movement/prone_crawl-90.png",
+        "loop": true
+      },
+      "jump": {
+        "label": "跳跃",
+        "frame_count": 8,
+        "fps": 12,
+        "custom": true,
+        "strip": "movement/jump-0.png",
+        "back": false
+      },
+      "diag_se_jump": {
+        "label": "跳跃·斜右下",
+        "frame_count": 8,
+        "fps": 12,
+        "custom": true,
+        "strip": "movement/jump-45.png",
+        "back": false
+      },
+      "jump_left": {
+        "label": "跳跃·侧面",
+        "frame_count": 8,
+        "fps": 12,
+        "custom": true,
+        "strip": "movement/jump-90.png",
+        "back": false
+      },
+      "diag_ne_jump": {
+        "label": "跳跃·斜右上(背面)",
+        "frame_count": 8,
+        "fps": 12,
+        "custom": true,
+        "strip": "movement/jump-135.png",
+        "back": true
+      },
+      "jump_up": {
+        "label": "跳跃·背面",
+        "frame_count": 8,
+        "fps": 12,
+        "custom": true,
+        "strip": "movement/jump-180.png",
+        "back": true
+      },
+      "head_shake": {
+        "label": "摇头无语",
+        "frame_count": 10,
+        "fps": 7,
+        "custom": true,
+        "strip": "emote/head_shake-0.png"
       }
     },
     "aliases": {
@@ -642,7 +704,6 @@
       "greatsword_cleave-45": "greatsword_cleave",
       "lance_thrust-45": "lance_thrust",
       "axe_sweep-45": "axe_sweep",
-      "dagger_stab-45": "dagger_stab",
       "bow_shoot-45": "bow_shoot",
       "staff_cast-45": "staff_cast",
       "hammer_slam-45": "hammer_slam",
@@ -654,7 +715,18 @@
       "use_item-45": "use_item",
       "climb-180": "climb",
       "ride_moto-90": "ride_moto",
-      "ride_bike-90": "ride_bike"
+      "ride_bike-90": "ride_bike",
+      "blow_kiss-0": "blow_kiss",
+      "crawl": "prone_crawl",
+      "prone_crawl-90": "prone_crawl",
+      "趴地爬行": "prone_crawl",
+      "jump-0": "jump",
+      "jump-45": "diag_se_jump",
+      "jump-90": "jump_left",
+      "jump-135": "diag_ne_jump",
+      "jump-180": "jump_up",
+      "jump_down": "jump",
+      "head_shake-0": "head_shake"
     },
     "alias_labels": {
       "run": "奔跑"
@@ -703,7 +775,13 @@
         "run_up",
         "climb",
         "ride_moto",
-        "ride_bike"
+        "ride_bike",
+        "prone_crawl",
+        "jump",
+        "diag_se_jump",
+        "jump_left",
+        "diag_ne_jump",
+        "jump_up"
       ],
       "combat": [
         "idle_breath",
@@ -720,7 +798,6 @@
         "greatsword_cleave",
         "lance_thrust",
         "axe_sweep",
-        "dagger_stab",
         "bow_shoot",
         "staff_cast",
         "hammer_slam",
@@ -763,7 +840,6 @@
         "greatsword_cleave",
         "lance_thrust",
         "axe_sweep",
-        "dagger_stab",
         "bow_shoot",
         "staff_cast",
         "hammer_slam",
