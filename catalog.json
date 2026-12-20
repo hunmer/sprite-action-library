@@ -214,12 +214,53 @@
       "ride_bike",
       "pistol_shoot",
       "diag_se_walk",
+      "diag_sw_walk",
       "diag_ne_walk",
       "jump",
       "diag_se_jump",
       "jump_left",
       "diag_ne_jump",
-      "jump_up"
+      "jump_up",
+      "cross_punch_s",
+      "cross_punch_se",
+      "cross_punch_e",
+      "cross_punch_ne",
+      "cross_punch_n",
+      "cross_punch_nw",
+      "cross_punch_w",
+      "cross_punch_sw",
+      "ride_horse_walk_s",
+      "ride_horse_walk_se",
+      "ride_horse_walk_e",
+      "ride_horse_walk_ne",
+      "ride_horse_walk_n",
+      "ride_horse_walk_nw",
+      "ride_horse_walk_w",
+      "ride_horse_walk_sw",
+      "ride_horse_run_s",
+      "ride_horse_run_se",
+      "ride_horse_run_e",
+      "ride_horse_run_ne",
+      "ride_horse_run_n",
+      "ride_horse_run_nw",
+      "ride_horse_run_w",
+      "ride_horse_run_sw",
+      "ride_wyvern_idle_s",
+      "ride_wyvern_idle_se",
+      "ride_wyvern_idle_e",
+      "ride_wyvern_idle_ne",
+      "ride_wyvern_idle_n",
+      "ride_wyvern_idle_nw",
+      "ride_wyvern_idle_w",
+      "ride_wyvern_idle_sw",
+      "ride_wyvern_fly_s",
+      "ride_wyvern_fly_se",
+      "ride_wyvern_fly_e",
+      "ride_wyvern_fly_ne",
+      "ride_wyvern_fly_n",
+      "ride_wyvern_fly_nw",
+      "ride_wyvern_fly_w",
+      "ride_wyvern_fly_sw"
     ],
     "actions": {
       "guard": {
@@ -468,6 +509,20 @@
         "custom": true,
         "strip": "emote/cheer_jump-0.png"
       },
+      "blow_kiss": {
+        "label": "抛飞吻",
+        "frame_count": 8,
+        "fps": 8,
+        "custom": true,
+        "strip": "emote/blow_kiss-0.png"
+      },
+      "head_shake": {
+        "label": "摇头无语",
+        "frame_count": 10,
+        "fps": 7,
+        "custom": true,
+        "strip": "emote/head_shake-0.png"
+      },
       "stretch": {
         "label": "伸懒腰",
         "frame_count": 6,
@@ -574,6 +629,14 @@
         "custom": true,
         "back": true
       },
+      "prone_crawl": {
+        "label": "匍匐前进",
+        "frame_count": 8,
+        "fps": 7,
+        "custom": true,
+        "strip": "movement/prone_crawl-90.png",
+        "loop": true
+      },
       "ride_moto": {
         "label": "骑摩托车",
         "frame_count": 8,
@@ -603,27 +666,21 @@
         "custom": true,
         "loop": true
       },
+      "diag_sw_walk": {
+        "label": "步行·斜左下",
+        "frame_count": 8,
+        "fps": 8,
+        "strip": "walk/diag_sw_walk-315.png",
+        "custom": true,
+        "loop": true
+      },
       "diag_ne_walk": {
         "label": "步行·斜右上(背面)",
         "frame_count": 8,
         "fps": 8,
         "strip": "walk/diag_ne_walk-135.png",
         "custom": true,
-        "back": true
-      },
-      "blow_kiss": {
-        "label": "抛飞吻",
-        "frame_count": 8,
-        "fps": 8,
-        "custom": true,
-        "strip": "emote/blow_kiss-0.png"
-      },
-      "prone_crawl": {
-        "label": "匍匐前进",
-        "frame_count": 8,
-        "fps": 7,
-        "custom": true,
-        "strip": "movement/prone_crawl-90.png",
+        "back": true,
         "loop": true
       },
       "jump": {
@@ -666,12 +723,332 @@
         "strip": "movement/jump-180.png",
         "back": true
       },
-      "head_shake": {
-        "label": "摇头无语",
-        "frame_count": 10,
-        "fps": 7,
+      "cross_punch_s": {
+        "label": "交叉直拳·正面",
+        "frame_count": 6,
+        "fps": 8,
+        "strip": "attack/cross_punch_s-0.png",
+        "custom": true
+      },
+      "cross_punch_se": {
+        "label": "交叉直拳·右前",
+        "frame_count": 6,
+        "fps": 8,
+        "strip": "attack/cross_punch_se-45.png",
+        "custom": true
+      },
+      "cross_punch_e": {
+        "label": "交叉直拳·右侧",
+        "frame_count": 6,
+        "fps": 8,
+        "strip": "attack/cross_punch_e-90.png",
+        "custom": true
+      },
+      "cross_punch_ne": {
+        "label": "交叉直拳·右后",
+        "frame_count": 6,
+        "fps": 8,
+        "strip": "attack/cross_punch_ne-135.png",
         "custom": true,
-        "strip": "emote/head_shake-0.png"
+        "back": true
+      },
+      "cross_punch_n": {
+        "label": "交叉直拳·背面",
+        "frame_count": 6,
+        "fps": 8,
+        "strip": "attack/cross_punch_n-180.png",
+        "custom": true,
+        "back": true
+      },
+      "cross_punch_nw": {
+        "label": "交叉直拳·左后",
+        "frame_count": 6,
+        "fps": 8,
+        "strip": "attack/cross_punch_nw-225.png",
+        "custom": true,
+        "back": true
+      },
+      "cross_punch_w": {
+        "label": "交叉直拳·左侧",
+        "frame_count": 6,
+        "fps": 8,
+        "strip": "attack/cross_punch_w-270.png",
+        "custom": true
+      },
+      "cross_punch_sw": {
+        "label": "交叉直拳·左前",
+        "frame_count": 6,
+        "fps": 8,
+        "strip": "attack/cross_punch_sw-315.png",
+        "custom": true
+      },
+      "ride_horse_walk_s": {
+        "label": "骑马步行·正面",
+        "frame_count": 12,
+        "fps": 12,
+        "strip": "mounted/ride_horse_walk_s-0.png",
+        "custom": true,
+        "loop": true
+      },
+      "ride_horse_walk_se": {
+        "label": "骑马步行·右前",
+        "frame_count": 12,
+        "fps": 12,
+        "strip": "mounted/ride_horse_walk_se-45.png",
+        "custom": true,
+        "loop": true
+      },
+      "ride_horse_walk_e": {
+        "label": "骑马步行·右侧",
+        "frame_count": 12,
+        "fps": 12,
+        "strip": "mounted/ride_horse_walk_e-90.png",
+        "custom": true,
+        "loop": true
+      },
+      "ride_horse_walk_ne": {
+        "label": "骑马步行·右后",
+        "frame_count": 12,
+        "fps": 12,
+        "strip": "mounted/ride_horse_walk_ne-135.png",
+        "custom": true,
+        "back": true,
+        "loop": true
+      },
+      "ride_horse_walk_n": {
+        "label": "骑马步行·背面",
+        "frame_count": 12,
+        "fps": 12,
+        "strip": "mounted/ride_horse_walk_n-180.png",
+        "custom": true,
+        "back": true,
+        "loop": true
+      },
+      "ride_horse_walk_nw": {
+        "label": "骑马步行·左后",
+        "frame_count": 12,
+        "fps": 12,
+        "strip": "mounted/ride_horse_walk_nw-225.png",
+        "custom": true,
+        "back": true,
+        "loop": true
+      },
+      "ride_horse_walk_w": {
+        "label": "骑马步行·左侧",
+        "frame_count": 12,
+        "fps": 12,
+        "strip": "mounted/ride_horse_walk_w-270.png",
+        "custom": true,
+        "loop": true
+      },
+      "ride_horse_walk_sw": {
+        "label": "骑马步行·左前",
+        "frame_count": 12,
+        "fps": 12,
+        "strip": "mounted/ride_horse_walk_sw-315.png",
+        "custom": true,
+        "loop": true
+      },
+      "ride_horse_run_s": {
+        "label": "骑马奔跑·正面",
+        "frame_count": 12,
+        "fps": 20,
+        "strip": "mounted/ride_horse_run_s-0.png",
+        "custom": true,
+        "loop": true
+      },
+      "ride_horse_run_se": {
+        "label": "骑马奔跑·右前",
+        "frame_count": 12,
+        "fps": 20,
+        "strip": "mounted/ride_horse_run_se-45.png",
+        "custom": true,
+        "loop": true
+      },
+      "ride_horse_run_e": {
+        "label": "骑马奔跑·右侧",
+        "frame_count": 12,
+        "fps": 20,
+        "strip": "mounted/ride_horse_run_e-90.png",
+        "custom": true,
+        "loop": true
+      },
+      "ride_horse_run_ne": {
+        "label": "骑马奔跑·右后",
+        "frame_count": 12,
+        "fps": 20,
+        "strip": "mounted/ride_horse_run_ne-135.png",
+        "custom": true,
+        "back": true,
+        "loop": true
+      },
+      "ride_horse_run_n": {
+        "label": "骑马奔跑·背面",
+        "frame_count": 12,
+        "fps": 20,
+        "strip": "mounted/ride_horse_run_n-180.png",
+        "custom": true,
+        "back": true,
+        "loop": true
+      },
+      "ride_horse_run_nw": {
+        "label": "骑马奔跑·左后",
+        "frame_count": 12,
+        "fps": 20,
+        "strip": "mounted/ride_horse_run_nw-225.png",
+        "custom": true,
+        "back": true,
+        "loop": true
+      },
+      "ride_horse_run_w": {
+        "label": "骑马奔跑·左侧",
+        "frame_count": 12,
+        "fps": 20,
+        "strip": "mounted/ride_horse_run_w-270.png",
+        "custom": true,
+        "loop": true
+      },
+      "ride_horse_run_sw": {
+        "label": "骑马奔跑·左前",
+        "frame_count": 12,
+        "fps": 20,
+        "strip": "mounted/ride_horse_run_sw-315.png",
+        "custom": true,
+        "loop": true
+      },
+      "ride_wyvern_idle_s": {
+        "label": "骑龙待机·正面",
+        "frame_count": 12,
+        "fps": 6,
+        "strip": "mounted/ride_wyvern_idle_s-0.png",
+        "custom": true,
+        "loop": true
+      },
+      "ride_wyvern_idle_se": {
+        "label": "骑龙待机·右前",
+        "frame_count": 12,
+        "fps": 6,
+        "strip": "mounted/ride_wyvern_idle_se-45.png",
+        "custom": true,
+        "loop": true
+      },
+      "ride_wyvern_idle_e": {
+        "label": "骑龙待机·右侧",
+        "frame_count": 12,
+        "fps": 6,
+        "strip": "mounted/ride_wyvern_idle_e-90.png",
+        "custom": true,
+        "loop": true
+      },
+      "ride_wyvern_idle_ne": {
+        "label": "骑龙待机·右后",
+        "frame_count": 12,
+        "fps": 6,
+        "strip": "mounted/ride_wyvern_idle_ne-135.png",
+        "custom": true,
+        "back": true,
+        "loop": true
+      },
+      "ride_wyvern_idle_n": {
+        "label": "骑龙待机·背面",
+        "frame_count": 12,
+        "fps": 6,
+        "strip": "mounted/ride_wyvern_idle_n-180.png",
+        "custom": true,
+        "back": true,
+        "loop": true
+      },
+      "ride_wyvern_idle_nw": {
+        "label": "骑龙待机·左后",
+        "frame_count": 12,
+        "fps": 6,
+        "strip": "mounted/ride_wyvern_idle_nw-225.png",
+        "custom": true,
+        "back": true,
+        "loop": true
+      },
+      "ride_wyvern_idle_w": {
+        "label": "骑龙待机·左侧",
+        "frame_count": 12,
+        "fps": 6,
+        "strip": "mounted/ride_wyvern_idle_w-270.png",
+        "custom": true,
+        "loop": true
+      },
+      "ride_wyvern_idle_sw": {
+        "label": "骑龙待机·左前",
+        "frame_count": 12,
+        "fps": 6,
+        "strip": "mounted/ride_wyvern_idle_sw-315.png",
+        "custom": true,
+        "loop": true
+      },
+      "ride_wyvern_fly_s": {
+        "label": "骑龙飞行·正面",
+        "frame_count": 12,
+        "fps": 14,
+        "strip": "mounted/ride_wyvern_fly_s-0.png",
+        "custom": true,
+        "loop": true
+      },
+      "ride_wyvern_fly_se": {
+        "label": "骑龙飞行·右前",
+        "frame_count": 12,
+        "fps": 14,
+        "strip": "mounted/ride_wyvern_fly_se-45.png",
+        "custom": true,
+        "loop": true
+      },
+      "ride_wyvern_fly_e": {
+        "label": "骑龙飞行·右侧",
+        "frame_count": 12,
+        "fps": 14,
+        "strip": "mounted/ride_wyvern_fly_e-90.png",
+        "custom": true,
+        "loop": true
+      },
+      "ride_wyvern_fly_ne": {
+        "label": "骑龙飞行·右后",
+        "frame_count": 12,
+        "fps": 14,
+        "strip": "mounted/ride_wyvern_fly_ne-135.png",
+        "custom": true,
+        "back": true,
+        "loop": true
+      },
+      "ride_wyvern_fly_n": {
+        "label": "骑龙飞行·背面",
+        "frame_count": 12,
+        "fps": 14,
+        "strip": "mounted/ride_wyvern_fly_n-180.png",
+        "custom": true,
+        "back": true,
+        "loop": true
+      },
+      "ride_wyvern_fly_nw": {
+        "label": "骑龙飞行·左后",
+        "frame_count": 12,
+        "fps": 14,
+        "strip": "mounted/ride_wyvern_fly_nw-225.png",
+        "custom": true,
+        "back": true,
+        "loop": true
+      },
+      "ride_wyvern_fly_w": {
+        "label": "骑龙飞行·左侧",
+        "frame_count": 12,
+        "fps": 14,
+        "strip": "mounted/ride_wyvern_fly_w-270.png",
+        "custom": true,
+        "loop": true
+      },
+      "ride_wyvern_fly_sw": {
+        "label": "骑龙飞行·左前",
+        "frame_count": 12,
+        "fps": 14,
+        "strip": "mounted/ride_wyvern_fly_sw-315.png",
+        "custom": true,
+        "loop": true
       }
     },
     "aliases": {
@@ -846,6 +1223,56 @@
         "shield_bash",
         "throw",
         "pistol_shoot"
+      ],
+      "cross_punch_8dir": [
+        "cross_punch_s",
+        "cross_punch_se",
+        "cross_punch_e",
+        "cross_punch_ne",
+        "cross_punch_n",
+        "cross_punch_nw",
+        "cross_punch_w",
+        "cross_punch_sw"
+      ],
+      "ride_horse_walk_8dir": [
+        "ride_horse_walk_s",
+        "ride_horse_walk_se",
+        "ride_horse_walk_e",
+        "ride_horse_walk_ne",
+        "ride_horse_walk_n",
+        "ride_horse_walk_nw",
+        "ride_horse_walk_w",
+        "ride_horse_walk_sw"
+      ],
+      "ride_horse_run_8dir": [
+        "ride_horse_run_s",
+        "ride_horse_run_se",
+        "ride_horse_run_e",
+        "ride_horse_run_ne",
+        "ride_horse_run_n",
+        "ride_horse_run_nw",
+        "ride_horse_run_w",
+        "ride_horse_run_sw"
+      ],
+      "ride_wyvern_idle_8dir": [
+        "ride_wyvern_idle_s",
+        "ride_wyvern_idle_se",
+        "ride_wyvern_idle_e",
+        "ride_wyvern_idle_ne",
+        "ride_wyvern_idle_n",
+        "ride_wyvern_idle_nw",
+        "ride_wyvern_idle_w",
+        "ride_wyvern_idle_sw"
+      ],
+      "ride_wyvern_fly_8dir": [
+        "ride_wyvern_fly_s",
+        "ride_wyvern_fly_se",
+        "ride_wyvern_fly_e",
+        "ride_wyvern_fly_ne",
+        "ride_wyvern_fly_n",
+        "ride_wyvern_fly_nw",
+        "ride_wyvern_fly_w",
+        "ride_wyvern_fly_sw"
       ]
     }
   },
