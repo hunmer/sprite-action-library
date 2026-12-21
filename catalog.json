@@ -260,7 +260,15 @@
       "ride_wyvern_fly_n",
       "ride_wyvern_fly_nw",
       "ride_wyvern_fly_w",
-      "ride_wyvern_fly_sw"
+      "ride_wyvern_fly_sw",
+      "ride_horse_rear_w",
+      "ride_horse_mount_w",
+      "ride_horse_dismount_w",
+      "ride_horse_fall_w",
+      "ride_wyvern_roar_w",
+      "ride_wyvern_mount_w",
+      "ride_wyvern_dismount_w",
+      "ride_wyvern_fall_w"
     ],
     "actions": {
       "guard": {
@@ -1049,6 +1057,86 @@
         "strip": "mounted/ride_wyvern_fly_sw-315.png",
         "custom": true,
         "loop": true
+      },
+      "ride_horse_rear_w": {
+        "label": "战马扬蹄·左侧循环",
+        "frame_count": 16,
+        "fps": 5.333333333333333,
+        "strip": "mounted/ride_horse_rear_w-270.png",
+        "custom": true,
+        "loop": true,
+        "mount_strip": "mount.png",
+        "foreground_strip": "foreground.png"
+      },
+      "ride_horse_mount_w": {
+        "label": "战马上马·左侧循环",
+        "frame_count": 16,
+        "fps": 5.333333333333333,
+        "strip": "mounted/ride_horse_mount_w-270.png",
+        "custom": true,
+        "loop": true,
+        "mount_strip": "mount.png",
+        "foreground_strip": "foreground.png"
+      },
+      "ride_horse_dismount_w": {
+        "label": "战马下马·左侧循环",
+        "frame_count": 16,
+        "fps": 5.333333333333333,
+        "strip": "mounted/ride_horse_dismount_w-270.png",
+        "custom": true,
+        "loop": true,
+        "mount_strip": "mount.png",
+        "foreground_strip": "foreground.png"
+      },
+      "ride_horse_fall_w": {
+        "label": "战马倒地·左侧循环",
+        "frame_count": 16,
+        "fps": 5.333333333333333,
+        "strip": "mounted/ride_horse_fall_w-270.png",
+        "custom": true,
+        "loop": true,
+        "mount_strip": "mount.png",
+        "foreground_strip": "foreground.png"
+      },
+      "ride_wyvern_roar_w": {
+        "label": "飞龙咆哮·左侧循环",
+        "frame_count": 16,
+        "fps": 5.333333333333333,
+        "strip": "mounted/ride_wyvern_roar_w-270.png",
+        "custom": true,
+        "loop": true,
+        "mount_strip": "mount.png",
+        "foreground_strip": "foreground.png"
+      },
+      "ride_wyvern_mount_w": {
+        "label": "飞龙骑上·左侧循环",
+        "frame_count": 16,
+        "fps": 5.333333333333333,
+        "strip": "mounted/ride_wyvern_mount_w-270.png",
+        "custom": true,
+        "loop": true,
+        "mount_strip": "mount.png",
+        "foreground_strip": "foreground.png"
+      },
+      "ride_wyvern_dismount_w": {
+        "label": "飞龙下来·左侧循环",
+        "frame_count": 16,
+        "fps": 5.333333333333333,
+        "strip": "mounted/ride_wyvern_dismount_w-270.png",
+        "custom": true,
+        "loop": true,
+        "mount_strip": "mount.png",
+        "foreground_strip": "foreground.png"
+      },
+      "ride_wyvern_fall_w": {
+        "label": "飞龙倒地·左侧循环",
+        "frame_count": 16,
+        "fps": 5.333333333333333,
+        "strip": "mounted/ride_wyvern_fall_w-270.png",
+        "custom": true,
+        "loop": true,
+        "mount_strip": "mount.png",
+        "foreground_strip": "foreground.png"
       }
     },
     "aliases": {
@@ -1273,6 +1361,16 @@
         "ride_wyvern_fly_nw",
         "ride_wyvern_fly_w",
         "ride_wyvern_fly_sw"
+      ],
+      "ride_special_loops_w": [
+        "ride_horse_rear_w",
+        "ride_horse_mount_w",
+        "ride_horse_dismount_w",
+        "ride_horse_fall_w",
+        "ride_wyvern_roar_w",
+        "ride_wyvern_mount_w",
+        "ride_wyvern_dismount_w",
+        "ride_wyvern_fall_w"
       ]
     }
   },
