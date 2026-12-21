@@ -1066,7 +1066,14 @@
         "custom": true,
         "loop": true,
         "mount_strip": "mount.png",
-        "foreground_strip": "foreground.png"
+        "foreground_strip": "foreground.png",
+        "character_layers": {
+          "hero": {
+            "original": "hero-original.png",
+            "head": "hero-head.png",
+            "outfit": "hero-outfit.png"
+          }
+        }
       },
       "ride_horse_mount_w": {
         "label": "战马上马·左侧循环",
@@ -1076,7 +1083,14 @@
         "custom": true,
         "loop": true,
         "mount_strip": "mount.png",
-        "foreground_strip": "foreground.png"
+        "foreground_strip": "foreground.png",
+        "character_layers": {
+          "hero": {
+            "original": "hero-original.png",
+            "head": "hero-head.png",
+            "outfit": "hero-outfit.png"
+          }
+        }
       },
       "ride_horse_dismount_w": {
         "label": "战马下马·左侧循环",
@@ -1086,7 +1100,14 @@
         "custom": true,
         "loop": true,
         "mount_strip": "mount.png",
-        "foreground_strip": "foreground.png"
+        "foreground_strip": "foreground.png",
+        "character_layers": {
+          "hero": {
+            "original": "hero-original.png",
+            "head": "hero-head.png",
+            "outfit": "hero-outfit.png"
+          }
+        }
       },
       "ride_horse_fall_w": {
         "label": "战马倒地·左侧循环",
@@ -1096,7 +1117,14 @@
         "custom": true,
         "loop": true,
         "mount_strip": "mount.png",
-        "foreground_strip": "foreground.png"
+        "foreground_strip": "foreground.png",
+        "character_layers": {
+          "hero": {
+            "original": "hero-original.png",
+            "head": "hero-head.png",
+            "outfit": "hero-outfit.png"
+          }
+        }
       },
       "ride_wyvern_roar_w": {
         "label": "飞龙咆哮·左侧循环",
@@ -1106,7 +1134,14 @@
         "custom": true,
         "loop": true,
         "mount_strip": "mount.png",
-        "foreground_strip": "foreground.png"
+        "foreground_strip": "foreground.png",
+        "character_layers": {
+          "hero": {
+            "original": "hero-original.png",
+            "head": "hero-head.png",
+            "outfit": "hero-outfit.png"
+          }
+        }
       },
       "ride_wyvern_mount_w": {
         "label": "飞龙骑上·左侧循环",
@@ -1116,7 +1151,14 @@
         "custom": true,
         "loop": true,
         "mount_strip": "mount.png",
-        "foreground_strip": "foreground.png"
+        "foreground_strip": "foreground.png",
+        "character_layers": {
+          "hero": {
+            "original": "hero-original.png",
+            "head": "hero-head.png",
+            "outfit": "hero-outfit.png"
+          }
+        }
       },
       "ride_wyvern_dismount_w": {
         "label": "飞龙下来·左侧循环",
@@ -1126,7 +1168,14 @@
         "custom": true,
         "loop": true,
         "mount_strip": "mount.png",
-        "foreground_strip": "foreground.png"
+        "foreground_strip": "foreground.png",
+        "character_layers": {
+          "hero": {
+            "original": "hero-original.png",
+            "head": "hero-head.png",
+            "outfit": "hero-outfit.png"
+          }
+        }
       },
       "ride_wyvern_fall_w": {
         "label": "飞龙倒地·左侧循环",
@@ -1136,7 +1185,14 @@
         "custom": true,
         "loop": true,
         "mount_strip": "mount.png",
-        "foreground_strip": "foreground.png"
+        "foreground_strip": "foreground.png",
+        "character_layers": {
+          "hero": {
+            "original": "hero-original.png",
+            "head": "hero-head.png",
+            "outfit": "hero-outfit.png"
+          }
+        }
       }
     },
     "aliases": {
