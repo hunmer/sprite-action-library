@@ -1072,6 +1072,81 @@
             "original": "hero-original.png",
             "head": "hero-head.png",
             "outfit": "hero-outfit.png"
+          },
+          "best_friend": {
+            "original": "best_friend-original.png",
+            "head": "best_friend-head.png",
+            "outfit": "best_friend-outfit.png"
+          },
+          "elf_companion": {
+            "original": "elf_companion-original.png",
+            "head": "elf_companion-head.png",
+            "outfit": "elf_companion-outfit.png"
+          },
+          "knight_officer": {
+            "original": "knight_officer-original.png",
+            "head": "knight_officer-head.png",
+            "outfit": "knight_officer-outfit.png"
+          },
+          "mercenary": {
+            "original": "mercenary-original.png",
+            "head": "mercenary-head.png",
+            "outfit": "mercenary-outfit.png"
+          },
+          "pegasus": {
+            "original": "pegasus-original.png",
+            "head": "pegasus-head.png",
+            "outfit": "pegasus-outfit.png"
+          },
+          "priest": {
+            "original": "priest-original.png",
+            "head": "priest-head.png",
+            "outfit": "priest-outfit.png"
+          },
+          "hierarch": {
+            "original": "hierarch-original.png",
+            "head": "hierarch-head.png",
+            "outfit": "hierarch-outfit.png"
+          },
+          "emperor": {
+            "original": "emperor-original.png",
+            "head": "emperor-head.png",
+            "outfit": "emperor-outfit.png"
+          },
+          "ash_berserker": {
+            "original": "ash_berserker-original.png",
+            "head": "ash_berserker-head.png",
+            "outfit": "ash_berserker-outfit.png"
+          },
+          "young_crusader": {
+            "original": "young_crusader-original.png",
+            "head": "young_crusader-head.png",
+            "outfit": "young_crusader-outfit.png"
+          },
+          "thief": {
+            "original": "thief-original.png",
+            "head": "thief-head.png",
+            "outfit": "thief-outfit.png"
+          },
+          "imperial_friend": {
+            "original": "imperial_friend-original.png",
+            "head": "imperial_friend-head.png",
+            "outfit": "imperial_friend-outfit.png"
+          },
+          "mystery_merchant": {
+            "original": "mystery_merchant-original.png",
+            "head": "mystery_merchant-head.png",
+            "outfit": "mystery_merchant-outfit.png"
+          },
+          "veteran_shieldbearer": {
+            "original": "veteran_shieldbearer-original.png",
+            "head": "veteran_shieldbearer-head.png",
+            "outfit": "veteran_shieldbearer-outfit.png"
+          },
+          "hero_brother": {
+            "original": "hero_brother-original.png",
+            "head": "hero_brother-head.png",
+            "outfit": "hero_brother-outfit.png"
           }
         }
       },
@@ -1089,6 +1164,81 @@
             "original": "hero-original.png",
             "head": "hero-head.png",
             "outfit": "hero-outfit.png"
+          },
+          "best_friend": {
+            "original": "best_friend-original.png",
+            "head": "best_friend-head.png",
+            "outfit": "best_friend-outfit.png"
+          },
+          "elf_companion": {
+            "original": "elf_companion-original.png",
+            "head": "elf_companion-head.png",
+            "outfit": "elf_companion-outfit.png"
+          },
+          "knight_officer": {
+            "original": "knight_officer-original.png",
+            "head": "knight_officer-head.png",
+            "outfit": "knight_officer-outfit.png"
+          },
+          "mercenary": {
+            "original": "mercenary-original.png",
+            "head": "mercenary-head.png",
+            "outfit": "mercenary-outfit.png"
+          },
+          "pegasus": {
+            "original": "pegasus-original.png",
+            "head": "pegasus-head.png",
+            "outfit": "pegasus-outfit.png"
+          },
+          "priest": {
+            "original": "priest-original.png",
+            "head": "priest-head.png",
+            "outfit": "priest-outfit.png"
+          },
+          "hierarch": {
+            "original": "hierarch-original.png",
+            "head": "hierarch-head.png",
+            "outfit": "hierarch-outfit.png"
+          },
+          "emperor": {
+            "original": "emperor-original.png",
+            "head": "emperor-head.png",
+            "outfit": "emperor-outfit.png"
+          },
+          "ash_berserker": {
+            "original": "ash_berserker-original.png",
+            "head": "ash_berserker-head.png",
+            "outfit": "ash_berserker-outfit.png"
+          },
+          "young_crusader": {
+            "original": "young_crusader-original.png",
+            "head": "young_crusader-head.png",
+            "outfit": "young_crusader-outfit.png"
+          },
+          "thief": {
+            "original": "thief-original.png",
+            "head": "thief-head.png",
+            "outfit": "thief-outfit.png"
+          },
+          "imperial_friend": {
+            "original": "imperial_friend-original.png",
+            "head": "imperial_friend-head.png",
+            "outfit": "imperial_friend-outfit.png"
+          },
+          "mystery_merchant": {
+            "original": "mystery_merchant-original.png",
+            "head": "mystery_merchant-head.png",
+            "outfit": "mystery_merchant-outfit.png"
+          },
+          "veteran_shieldbearer": {
+            "original": "veteran_shieldbearer-original.png",
+            "head": "veteran_shieldbearer-head.png",
+            "outfit": "veteran_shieldbearer-outfit.png"
+          },
+          "hero_brother": {
+            "original": "hero_brother-original.png",
+            "head": "hero_brother-head.png",
+            "outfit": "hero_brother-outfit.png"
           }
         }
       },
@@ -1106,6 +1256,81 @@
             "original": "hero-original.png",
             "head": "hero-head.png",
             "outfit": "hero-outfit.png"
+          },
+          "best_friend": {
+            "original": "best_friend-original.png",
+            "head": "best_friend-head.png",
+            "outfit": "best_friend-outfit.png"
+          },
+          "elf_companion": {
+            "original": "elf_companion-original.png",
+            "head": "elf_companion-head.png",
+            "outfit": "elf_companion-outfit.png"
+          },
+          "knight_officer": {
+            "original": "knight_officer-original.png",
+            "head": "knight_officer-head.png",
+            "outfit": "knight_officer-outfit.png"
+          },
+          "mercenary": {
+            "original": "mercenary-original.png",
+            "head": "mercenary-head.png",
+            "outfit": "mercenary-outfit.png"
+          },
+          "pegasus": {
+            "original": "pegasus-original.png",
+            "head": "pegasus-head.png",
+            "outfit": "pegasus-outfit.png"
+          },
+          "priest": {
+            "original": "priest-original.png",
+            "head": "priest-head.png",
+            "outfit": "priest-outfit.png"
+          },
+          "hierarch": {
+            "original": "hierarch-original.png",
+            "head": "hierarch-head.png",
+            "outfit": "hierarch-outfit.png"
+          },
+          "emperor": {
+            "original": "emperor-original.png",
+            "head": "emperor-head.png",
+            "outfit": "emperor-outfit.png"
+          },
+          "ash_berserker": {
+            "original": "ash_berserker-original.png",
+            "head": "ash_berserker-head.png",
+            "outfit": "ash_berserker-outfit.png"
+          },
+          "young_crusader": {
+            "original": "young_crusader-original.png",
+            "head": "young_crusader-head.png",
+            "outfit": "young_crusader-outfit.png"
+          },
+          "thief": {
+            "original": "thief-original.png",
+            "head": "thief-head.png",
+            "outfit": "thief-outfit.png"
+          },
+          "imperial_friend": {
+            "original": "imperial_friend-original.png",
+            "head": "imperial_friend-head.png",
+            "outfit": "imperial_friend-outfit.png"
+          },
+          "mystery_merchant": {
+            "original": "mystery_merchant-original.png",
+            "head": "mystery_merchant-head.png",
+            "outfit": "mystery_merchant-outfit.png"
+          },
+          "veteran_shieldbearer": {
+            "original": "veteran_shieldbearer-original.png",
+            "head": "veteran_shieldbearer-head.png",
+            "outfit": "veteran_shieldbearer-outfit.png"
+          },
+          "hero_brother": {
+            "original": "hero_brother-original.png",
+            "head": "hero_brother-head.png",
+            "outfit": "hero_brother-outfit.png"
           }
         }
       },
@@ -1123,6 +1348,81 @@
             "original": "hero-original.png",
             "head": "hero-head.png",
             "outfit": "hero-outfit.png"
+          },
+          "best_friend": {
+            "original": "best_friend-original.png",
+            "head": "best_friend-head.png",
+            "outfit": "best_friend-outfit.png"
+          },
+          "elf_companion": {
+            "original": "elf_companion-original.png",
+            "head": "elf_companion-head.png",
+            "outfit": "elf_companion-outfit.png"
+          },
+          "knight_officer": {
+            "original": "knight_officer-original.png",
+            "head": "knight_officer-head.png",
+            "outfit": "knight_officer-outfit.png"
+          },
+          "mercenary": {
+            "original": "mercenary-original.png",
+            "head": "mercenary-head.png",
+            "outfit": "mercenary-outfit.png"
+          },
+          "pegasus": {
+            "original": "pegasus-original.png",
+            "head": "pegasus-head.png",
+            "outfit": "pegasus-outfit.png"
+          },
+          "priest": {
+            "original": "priest-original.png",
+            "head": "priest-head.png",
+            "outfit": "priest-outfit.png"
+          },
+          "hierarch": {
+            "original": "hierarch-original.png",
+            "head": "hierarch-head.png",
+            "outfit": "hierarch-outfit.png"
+          },
+          "emperor": {
+            "original": "emperor-original.png",
+            "head": "emperor-head.png",
+            "outfit": "emperor-outfit.png"
+          },
+          "ash_berserker": {
+            "original": "ash_berserker-original.png",
+            "head": "ash_berserker-head.png",
+            "outfit": "ash_berserker-outfit.png"
+          },
+          "young_crusader": {
+            "original": "young_crusader-original.png",
+            "head": "young_crusader-head.png",
+            "outfit": "young_crusader-outfit.png"
+          },
+          "thief": {
+            "original": "thief-original.png",
+            "head": "thief-head.png",
+            "outfit": "thief-outfit.png"
+          },
+          "imperial_friend": {
+            "original": "imperial_friend-original.png",
+            "head": "imperial_friend-head.png",
+            "outfit": "imperial_friend-outfit.png"
+          },
+          "mystery_merchant": {
+            "original": "mystery_merchant-original.png",
+            "head": "mystery_merchant-head.png",
+            "outfit": "mystery_merchant-outfit.png"
+          },
+          "veteran_shieldbearer": {
+            "original": "veteran_shieldbearer-original.png",
+            "head": "veteran_shieldbearer-head.png",
+            "outfit": "veteran_shieldbearer-outfit.png"
+          },
+          "hero_brother": {
+            "original": "hero_brother-original.png",
+            "head": "hero_brother-head.png",
+            "outfit": "hero_brother-outfit.png"
           }
         }
       },
@@ -1140,6 +1440,81 @@
             "original": "hero-original.png",
             "head": "hero-head.png",
             "outfit": "hero-outfit.png"
+          },
+          "best_friend": {
+            "original": "best_friend-original.png",
+            "head": "best_friend-head.png",
+            "outfit": "best_friend-outfit.png"
+          },
+          "elf_companion": {
+            "original": "elf_companion-original.png",
+            "head": "elf_companion-head.png",
+            "outfit": "elf_companion-outfit.png"
+          },
+          "knight_officer": {
+            "original": "knight_officer-original.png",
+            "head": "knight_officer-head.png",
+            "outfit": "knight_officer-outfit.png"
+          },
+          "mercenary": {
+            "original": "mercenary-original.png",
+            "head": "mercenary-head.png",
+            "outfit": "mercenary-outfit.png"
+          },
+          "pegasus": {
+            "original": "pegasus-original.png",
+            "head": "pegasus-head.png",
+            "outfit": "pegasus-outfit.png"
+          },
+          "priest": {
+            "original": "priest-original.png",
+            "head": "priest-head.png",
+            "outfit": "priest-outfit.png"
+          },
+          "hierarch": {
+            "original": "hierarch-original.png",
+            "head": "hierarch-head.png",
+            "outfit": "hierarch-outfit.png"
+          },
+          "emperor": {
+            "original": "emperor-original.png",
+            "head": "emperor-head.png",
+            "outfit": "emperor-outfit.png"
+          },
+          "ash_berserker": {
+            "original": "ash_berserker-original.png",
+            "head": "ash_berserker-head.png",
+            "outfit": "ash_berserker-outfit.png"
+          },
+          "young_crusader": {
+            "original": "young_crusader-original.png",
+            "head": "young_crusader-head.png",
+            "outfit": "young_crusader-outfit.png"
+          },
+          "thief": {
+            "original": "thief-original.png",
+            "head": "thief-head.png",
+            "outfit": "thief-outfit.png"
+          },
+          "imperial_friend": {
+            "original": "imperial_friend-original.png",
+            "head": "imperial_friend-head.png",
+            "outfit": "imperial_friend-outfit.png"
+          },
+          "mystery_merchant": {
+            "original": "mystery_merchant-original.png",
+            "head": "mystery_merchant-head.png",
+            "outfit": "mystery_merchant-outfit.png"
+          },
+          "veteran_shieldbearer": {
+            "original": "veteran_shieldbearer-original.png",
+            "head": "veteran_shieldbearer-head.png",
+            "outfit": "veteran_shieldbearer-outfit.png"
+          },
+          "hero_brother": {
+            "original": "hero_brother-original.png",
+            "head": "hero_brother-head.png",
+            "outfit": "hero_brother-outfit.png"
           }
         }
       },
@@ -1157,6 +1532,81 @@
             "original": "hero-original.png",
             "head": "hero-head.png",
             "outfit": "hero-outfit.png"
+          },
+          "best_friend": {
+            "original": "best_friend-original.png",
+            "head": "best_friend-head.png",
+            "outfit": "best_friend-outfit.png"
+          },
+          "elf_companion": {
+            "original": "elf_companion-original.png",
+            "head": "elf_companion-head.png",
+            "outfit": "elf_companion-outfit.png"
+          },
+          "knight_officer": {
+            "original": "knight_officer-original.png",
+            "head": "knight_officer-head.png",
+            "outfit": "knight_officer-outfit.png"
+          },
+          "mercenary": {
+            "original": "mercenary-original.png",
+            "head": "mercenary-head.png",
+            "outfit": "mercenary-outfit.png"
+          },
+          "pegasus": {
+            "original": "pegasus-original.png",
+            "head": "pegasus-head.png",
+            "outfit": "pegasus-outfit.png"
+          },
+          "priest": {
+            "original": "priest-original.png",
+            "head": "priest-head.png",
+            "outfit": "priest-outfit.png"
+          },
+          "hierarch": {
+            "original": "hierarch-original.png",
+            "head": "hierarch-head.png",
+            "outfit": "hierarch-outfit.png"
+          },
+          "emperor": {
+            "original": "emperor-original.png",
+            "head": "emperor-head.png",
+            "outfit": "emperor-outfit.png"
+          },
+          "ash_berserker": {
+            "original": "ash_berserker-original.png",
+            "head": "ash_berserker-head.png",
+            "outfit": "ash_berserker-outfit.png"
+          },
+          "young_crusader": {
+            "original": "young_crusader-original.png",
+            "head": "young_crusader-head.png",
+            "outfit": "young_crusader-outfit.png"
+          },
+          "thief": {
+            "original": "thief-original.png",
+            "head": "thief-head.png",
+            "outfit": "thief-outfit.png"
+          },
+          "imperial_friend": {
+            "original": "imperial_friend-original.png",
+            "head": "imperial_friend-head.png",
+            "outfit": "imperial_friend-outfit.png"
+          },
+          "mystery_merchant": {
+            "original": "mystery_merchant-original.png",
+            "head": "mystery_merchant-head.png",
+            "outfit": "mystery_merchant-outfit.png"
+          },
+          "veteran_shieldbearer": {
+            "original": "veteran_shieldbearer-original.png",
+            "head": "veteran_shieldbearer-head.png",
+            "outfit": "veteran_shieldbearer-outfit.png"
+          },
+          "hero_brother": {
+            "original": "hero_brother-original.png",
+            "head": "hero_brother-head.png",
+            "outfit": "hero_brother-outfit.png"
           }
         }
       },
@@ -1174,6 +1624,81 @@
             "original": "hero-original.png",
             "head": "hero-head.png",
             "outfit": "hero-outfit.png"
+          },
+          "best_friend": {
+            "original": "best_friend-original.png",
+            "head": "best_friend-head.png",
+            "outfit": "best_friend-outfit.png"
+          },
+          "elf_companion": {
+            "original": "elf_companion-original.png",
+            "head": "elf_companion-head.png",
+            "outfit": "elf_companion-outfit.png"
+          },
+          "knight_officer": {
+            "original": "knight_officer-original.png",
+            "head": "knight_officer-head.png",
+            "outfit": "knight_officer-outfit.png"
+          },
+          "mercenary": {
+            "original": "mercenary-original.png",
+            "head": "mercenary-head.png",
+            "outfit": "mercenary-outfit.png"
+          },
+          "pegasus": {
+            "original": "pegasus-original.png",
+            "head": "pegasus-head.png",
+            "outfit": "pegasus-outfit.png"
+          },
+          "priest": {
+            "original": "priest-original.png",
+            "head": "priest-head.png",
+            "outfit": "priest-outfit.png"
+          },
+          "hierarch": {
+            "original": "hierarch-original.png",
+            "head": "hierarch-head.png",
+            "outfit": "hierarch-outfit.png"
+          },
+          "emperor": {
+            "original": "emperor-original.png",
+            "head": "emperor-head.png",
+            "outfit": "emperor-outfit.png"
+          },
+          "ash_berserker": {
+            "original": "ash_berserker-original.png",
+            "head": "ash_berserker-head.png",
+            "outfit": "ash_berserker-outfit.png"
+          },
+          "young_crusader": {
+            "original": "young_crusader-original.png",
+            "head": "young_crusader-head.png",
+            "outfit": "young_crusader-outfit.png"
+          },
+          "thief": {
+            "original": "thief-original.png",
+            "head": "thief-head.png",
+            "outfit": "thief-outfit.png"
+          },
+          "imperial_friend": {
+            "original": "imperial_friend-original.png",
+            "head": "imperial_friend-head.png",
+            "outfit": "imperial_friend-outfit.png"
+          },
+          "mystery_merchant": {
+            "original": "mystery_merchant-original.png",
+            "head": "mystery_merchant-head.png",
+            "outfit": "mystery_merchant-outfit.png"
+          },
+          "veteran_shieldbearer": {
+            "original": "veteran_shieldbearer-original.png",
+            "head": "veteran_shieldbearer-head.png",
+            "outfit": "veteran_shieldbearer-outfit.png"
+          },
+          "hero_brother": {
+            "original": "hero_brother-original.png",
+            "head": "hero_brother-head.png",
+            "outfit": "hero_brother-outfit.png"
           }
         }
       },
@@ -1191,6 +1716,81 @@
             "original": "hero-original.png",
             "head": "hero-head.png",
             "outfit": "hero-outfit.png"
+          },
+          "best_friend": {
+            "original": "best_friend-original.png",
+            "head": "best_friend-head.png",
+            "outfit": "best_friend-outfit.png"
+          },
+          "elf_companion": {
+            "original": "elf_companion-original.png",
+            "head": "elf_companion-head.png",
+            "outfit": "elf_companion-outfit.png"
+          },
+          "knight_officer": {
+            "original": "knight_officer-original.png",
+            "head": "knight_officer-head.png",
+            "outfit": "knight_officer-outfit.png"
+          },
+          "mercenary": {
+            "original": "mercenary-original.png",
+            "head": "mercenary-head.png",
+            "outfit": "mercenary-outfit.png"
+          },
+          "pegasus": {
+            "original": "pegasus-original.png",
+            "head": "pegasus-head.png",
+            "outfit": "pegasus-outfit.png"
+          },
+          "priest": {
+            "original": "priest-original.png",
+            "head": "priest-head.png",
+            "outfit": "priest-outfit.png"
+          },
+          "hierarch": {
+            "original": "hierarch-original.png",
+            "head": "hierarch-head.png",
+            "outfit": "hierarch-outfit.png"
+          },
+          "emperor": {
+            "original": "emperor-original.png",
+            "head": "emperor-head.png",
+            "outfit": "emperor-outfit.png"
+          },
+          "ash_berserker": {
+            "original": "ash_berserker-original.png",
+            "head": "ash_berserker-head.png",
+            "outfit": "ash_berserker-outfit.png"
+          },
+          "young_crusader": {
+            "original": "young_crusader-original.png",
+            "head": "young_crusader-head.png",
+            "outfit": "young_crusader-outfit.png"
+          },
+          "thief": {
+            "original": "thief-original.png",
+            "head": "thief-head.png",
+            "outfit": "thief-outfit.png"
+          },
+          "imperial_friend": {
+            "original": "imperial_friend-original.png",
+            "head": "imperial_friend-head.png",
+            "outfit": "imperial_friend-outfit.png"
+          },
+          "mystery_merchant": {
+            "original": "mystery_merchant-original.png",
+            "head": "mystery_merchant-head.png",
+            "outfit": "mystery_merchant-outfit.png"
+          },
+          "veteran_shieldbearer": {
+            "original": "veteran_shieldbearer-original.png",
+            "head": "veteran_shieldbearer-head.png",
+            "outfit": "veteran_shieldbearer-outfit.png"
+          },
+          "hero_brother": {
+            "original": "hero_brother-original.png",
+            "head": "hero_brother-head.png",
+            "outfit": "hero_brother-outfit.png"
           }
         }
       }
