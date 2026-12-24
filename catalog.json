@@ -1797,8 +1797,8 @@
       },
       "panting": {
         "label": "喘气",
-        "frame_count": 10,
-        "fps": 10,
+        "frame_count": 8,
+        "fps": 9,
         "strip": "idle/panting-45.png",
         "custom": true,
         "loop": true
