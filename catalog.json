@@ -268,7 +268,8 @@
       "ride_wyvern_roar_w",
       "ride_wyvern_mount_w",
       "ride_wyvern_dismount_w",
-      "ride_wyvern_fall_w"
+      "ride_wyvern_fall_w",
+      "panting"
     ],
     "actions": {
       "guard": {
@@ -1793,6 +1794,14 @@
             "outfit": "hero_brother-outfit.png"
           }
         }
+      },
+      "panting": {
+        "label": "喘气",
+        "frame_count": 10,
+        "fps": 10,
+        "strip": "idle/panting-45.png",
+        "custom": true,
+        "loop": true
       }
     },
     "aliases": {
